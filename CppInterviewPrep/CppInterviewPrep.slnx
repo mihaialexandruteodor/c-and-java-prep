@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CppInterviewPrep/CppInterviewPrep.vcxproj" />
+  <Project Path="CppInterviewPrep/CppInterviewPrep.vcxproj" Id="a3f29d56-b9e0-4b39-8534-61df8b721793" />
 </Solution>
