@@ -13,12 +13,21 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Source Files\employeeOOP">
+      <UniqueIdentifier>{55c71f6d-8392-4a5b-b531-a33e933cb118}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\w3school">
+      <UniqueIdentifier>{004e6ddf-f4d4-46d7-bf43-9c06846b97e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\w3school\output">
+      <UniqueIdentifier>{26089506-1300-4ae8-b98c-1ab50616abb8}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="Employee.cpp">
+      <Filter>Source Files\employeeOOP</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -28,6 +37,15 @@
   <ItemGroup>
     <ClInclude Include="Employee.h">
       <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="mainEmployee.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="newline.h">
+      <Filter>Header Files\w3school\output</Filter>
+    </ClInclude>
+    <ClInclude Include="w3import.h">
+      <Filter>Header Files\w3school</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
