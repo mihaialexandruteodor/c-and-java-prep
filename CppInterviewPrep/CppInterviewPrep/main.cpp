@@ -20,7 +20,7 @@ int main()
     reference.setAge(31);
 
     // 4. Pointer
-    Employee* pointer = &employee;
+    Employee* pointer = &employee; 
 
     pointer->setName("Alexander");
 
@@ -50,6 +50,32 @@ int main()
 
     std::cout << "\nCopy:\n";
     copy.print();
+
+    int x = 7;
+    int* p = &x;
+    int& r = x;
+    int r2 = x;
+    //int* p2 = x;
+
+    std::cout << "\nTEST:\n";
+
+    std::cout << p << "\n";
+    std::cout << *p << "\n";
+    std::cout << r << "\n";
+    std::cout << r2 << "\n";
+
+    std::cout << "\nTEST 2:\n";
+
+    x = 20;
+
+    std::cout << x << "\n";
+    std::cout << *p << "\n";
+    std::cout << r << "\n";
+    std::cout << r2 << "\n";
+
+
+    std::cout << "\n\n";
+
 
     return 0;
 }
