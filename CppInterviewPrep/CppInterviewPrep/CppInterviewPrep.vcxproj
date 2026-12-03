@@ -141,6 +141,7 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Employee.cpp" />
+    <ClCompile Include="pointers_references.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include=".gitignore" />
@@ -149,6 +150,7 @@
     <ClInclude Include="Employee.h" />
     <ClInclude Include="mainEmployee.h" />
     <ClInclude Include="newline.h" />
+    <ClInclude Include="other_imports.h" />
     <ClInclude Include="w3import.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

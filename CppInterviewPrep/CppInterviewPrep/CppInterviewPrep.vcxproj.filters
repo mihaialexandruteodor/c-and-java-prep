@@ -22,6 +22,9 @@
     <Filter Include="Header Files\w3school\output">
       <UniqueIdentifier>{26089506-1300-4ae8-b98c-1ab50616abb8}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\pointers references">
+      <UniqueIdentifier>{e5ff793a-df87-4bf2-b5df-09a870625837}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Employee.cpp">
@@ -29,6 +32,9 @@
     </ClCompile>
     <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="pointers_references.h">
+      <Filter>Header Files\pointers references</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -46,6 +52,9 @@
     </ClInclude>
     <ClInclude Include="w3import.h">
       <Filter>Header Files\w3school</Filter>
+    </ClInclude>
+    <ClInclude Include="other_imports.h">
+      <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
