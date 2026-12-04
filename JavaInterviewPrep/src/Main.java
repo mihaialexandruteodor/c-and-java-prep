@@ -2,6 +2,14 @@ public class Main {
 
     public static void main(String[] args) {
 
+        //day1();
+
+        MemoryManagement.run();
+    }
+
+
+
+    public static void day1() {
         // 1. Object creation
         Employee employee = new Employee("Alex", 30, 43000);
 
