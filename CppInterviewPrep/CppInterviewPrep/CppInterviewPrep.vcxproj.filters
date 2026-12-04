@@ -25,6 +25,9 @@
     <Filter Include="Header Files\pointers references">
       <UniqueIdentifier>{e5ff793a-df87-4bf2-b5df-09a870625837}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\RAII">
+      <UniqueIdentifier>{e0aadc57-ac44-4f3b-bab4-b11c1852dcca}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Employee.cpp">
@@ -55,6 +58,9 @@
     </ClInclude>
     <ClInclude Include="other_imports.h">
       <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files\RAII</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

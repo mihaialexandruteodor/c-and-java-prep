@@ -151,6 +151,7 @@
     <ClInclude Include="mainEmployee.h" />
     <ClInclude Include="newline.h" />
     <ClInclude Include="other_imports.h" />
+    <ClInclude Include="Resource.h" />
     <ClInclude Include="w3import.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
