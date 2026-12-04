@@ -28,6 +28,9 @@
     <Filter Include="Header Files\RAII">
       <UniqueIdentifier>{e0aadc57-ac44-4f3b-bab4-b11c1852dcca}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\smart pointers">
+      <UniqueIdentifier>{f9a75e3f-2e78-4287-8eda-3c57d75b29bd}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Employee.cpp">
@@ -38,6 +41,9 @@
     </ClCompile>
     <ClCompile Include="pointers_references.h">
       <Filter>Header Files\pointers references</Filter>
+    </ClCompile>
+    <ClCompile Include="smart_pointers.cpp">
+      <Filter>Source Files\smart pointers</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -61,6 +67,9 @@
     </ClInclude>
     <ClInclude Include="Resource.h">
       <Filter>Header Files\RAII</Filter>
+    </ClInclude>
+    <ClInclude Include="smart_pointers.h">
+      <Filter>Header Files\pointers references</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

@@ -142,6 +142,7 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Employee.cpp" />
     <ClCompile Include="pointers_references.h" />
+    <ClCompile Include="smart_pointers.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include=".gitignore" />
@@ -152,6 +153,7 @@
     <ClInclude Include="newline.h" />
     <ClInclude Include="other_imports.h" />
     <ClInclude Include="Resource.h" />
+    <ClInclude Include="smart_pointers.h" />
     <ClInclude Include="w3import.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

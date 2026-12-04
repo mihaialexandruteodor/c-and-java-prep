@@ -33,7 +33,9 @@ int main() {
 
 	//pointers_references();
 
-    testRAII();
+    //testRAII();
+
+    smart_pointers();
 
 	return 0;
 }
